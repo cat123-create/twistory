@@ -1,18 +1,8 @@
-TWISTORY WEBSITE — INSTALLATION NOTES
+TWISTORY website prototype
 
-Files:
-- index.html: the complete standalone TWISTORY landing page.
+Open index.html in a web browser to preview it.
+To publish with GitHub Pages, upload/replace index.html in your repository and commit the change.
 
-To preview:
-1. Open index.html in a modern browser.
+This is a static front-end prototype. It does not yet include a secure admin dashboard, persistent product database, real cart inventory, payment processing, or live order tracking. Those require a backend and payment-provider setup.
 
-To publish with GitHub Pages:
-1. Open your TWISTORY GitHub repository.
-2. Replace the existing index.html with this file.
-3. Commit the change to the branch/folder configured for GitHub Pages.
-4. Wait for GitHub Pages to deploy the commit.
-
-Important:
-- The collection area is intentionally empty. No sample products, placeholder listings, product photos, or prices are included.
-- This is a static landing page. It does not yet include a product database, admin dashboard, shopping cart, or checkout.
-- The page uses Google Fonts when an internet connection is available and falls back to system fonts otherwise.
+No products, product photographs, prices, reviews, stock claims, or fake orders are included.
