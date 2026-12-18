@@ -1,19 +1,20 @@
-TWISTORY website
+TWISTORY WEBSITE — PREVIEW EDITION
 
-Files:
-- index.html: the standalone website. All styles, artwork, and page navigation are included in this file.
+Files
+- index.html: the website
+- assets/infinity-cube-black-preview.png: illustrative preview render for the black Infinity Cube
 
-To preview:
-1. Open index.html in a modern browser.
+Important
+- The Infinity Cube image is an AI-generated illustrative render, not a photograph of the finished print.
+- The Infinity Cube is shown as a preview only. No price or purchase button is enabled.
+- Confirm commercial-use permission for the exact model before offering it for sale.
+- The 12-in-1 model and sword-shaped spiral item have not been added to the public shop.
 
-To publish with GitHub Pages:
-1. Open your TWISTORY GitHub repository.
-2. Replace the existing index.html with this file.
-3. Commit the change.
-4. GitHub Pages will publish the updated site.
+Publishing with GitHub Pages
+1. Open your repository.
+2. Upload/replace index.html.
+3. Upload the entire assets folder alongside index.html.
+4. Commit the changes.
+5. Open the GitHub Pages site after it finishes publishing.
 
-Current scope:
-- Home, Shop, About, Contact, and empty Shopping Bag pages.
-- The homepage is intentionally minimal; shopping categories and the empty collection have moved to the separate Shop page.
-- No products, product photos, prices, reviews, or inventory have been added.
-- This is a static front-end prototype. It does not yet include a live product database, secure admin dashboard, payment processing, or real order tracking.
+Keep the assets folder in the same directory as index.html or the preview image will not load.
