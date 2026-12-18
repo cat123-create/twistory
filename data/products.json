@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {"id": "sliders", "name": "Sliders"},
+    {"id": "clickers", "name": "Clickers"},
+    {"id": "spinners", "name": "Spinners"},
+    {"id": "gear-fidgets", "name": "Gear Fidgets"},
+    {"id": "infinity-cubes", "name": "Infinity Cubes"},
+    {"id": "other-fidgets", "name": "Other Fidgets"}
+  ],
+  "products": [
+    {"id": "slider-classic", "name": "Classic Slider", "category": "sliders", "price": 12.00, "featured": true, "bestseller": true, "in_stock": 20, "colors": ["Charcoal", "Orange"], "description": "A smooth bar that slides inside a closed track. Quiet, satisfying, and easy to carry.", "specs": ["Size: 100 x 24 x 12 mm", "Material: PLA", "Print-in-place, no assembly"], "image": "images/slider.jpg", "stripe_link": ""},
+    {"id": "clicker-button", "name": "Clicker Button", "category": "clickers", "price": 9.00, "featured": true, "bestseller": false, "in_stock": 25, "colors": ["White", "Blue"], "description": "A push button held in a bezel. Press it, pop it back, repeat.", "specs": ["Size: 26 mm diameter", "Material: PLA", "Print-in-place, no assembly"], "image": "images/clicker.jpg", "stripe_link": ""},
+    {"id": "dial-knurled", "name": "Knurled Dial", "category": "other-fidgets", "price": 11.00, "featured": false, "bestseller": true, "in_stock": 18, "colors": ["Charcoal", "Orange"], "description": "A knurled disc that spins on a captive stud.", "specs": ["Size: 43 mm diameter", "Material: PLA", "Print-in-place, no assembly"], "image": "images/dial.jpg", "stripe_link": ""},
+    {"id": "popit-bumps", "name": "Pop-It Bumps", "category": "other-fidgets", "price": 14.00, "featured": true, "bestseller": true, "in_stock": 15, "colors": ["Charcoal", "White"], "description": "A 3 x 3 grid of domes to press and release.", "specs": ["Size: 50 x 50 mm", "Material: PLA"], "image": "images/popit.jpg", "stripe_link": ""},
+    {"id": "tri-spinner", "name": "Tri-Spinner", "category": "spinners", "price": 13.00, "featured": true, "bestseller": false, "in_stock": 12, "colors": ["Orange", "Blue"], "description": "A classic three-arm spinner. Fits a 608 bearing.", "specs": ["Size: 64 mm across", "Bearing: 608 (not included)", "Material: PLA"], "image": "images/spinner.jpg", "stripe_link": ""},
+    {"id": "gear-fidget", "name": "Gear Fidget", "category": "gear-fidgets", "price": 10.00, "featured": false, "bestseller": false, "in_stock": 14, "colors": ["Charcoal", "Blue"], "description": "A 12-tooth gear that turns on an axle or pin.", "specs": ["Size: 50 mm across", "Material: PLA"], "image": "images/gear.jpg", "stripe_link": ""},
+    {"id": "worry-stone", "name": "Worry Stone", "category": "other-fidgets", "price": 8.00, "featured": false, "bestseller": false, "in_stock": 30, "colors": ["Charcoal", "White"], "description": "A smooth, flat-bottomed dome to rub between your fingers.", "specs": ["Size: 46 x 32 mm", "Material: PLA"], "image": "images/worry-stone.jpg", "stripe_link": ""},
+    {"id": "infinity-cube", "name": "Infinity Cube", "category": "infinity-cubes", "price": 18.00, "featured": false, "bestseller": false, "in_stock": 0, "colors": ["Charcoal"], "description": "Coming soon. A folding cube that flips into endless shapes.", "specs": ["Material: PLA"], "image": "images/infinity-cube.jpg", "stripe_link": ""}
+  ]
+}
